@@ -63,10 +63,10 @@ build:
 # Build + install
 install: build
     # Plugin
-    install -DT "target/release/{{LIB_NAME}}" "{{clean(PKGDIR + "/" + PLUGIN_PATH)}}"
+    sudo install -DT "target/release/{{LIB_NAME}}" "{{clean(PKGDIR + "/" + PLUGIN_PATH)}}"
 
     # License
-    install -Dt "{{PKGDIR}}{{LICENSES_DIR}}" LICENSE
+    sudo install -Dt "{{PKGDIR}}{{LICENSES_DIR}}" LICENSE
 
     cargo clean
 
